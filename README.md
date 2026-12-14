@@ -72,6 +72,14 @@ the badge landed, report with numbers. No spam PRs, no star rings, no fake
 co-authors, no self-accepted answers. The badge is a side effect of real
 work, never the other way around.
 
+## Farm together
+
+This repo is a community hub: open a real PR to progress Pull Shark, pair
+with another contributor for Pair Extraordinaire, ask and answer real
+questions in [Discussions](https://github.com/dankezo/gh-achievement-hunter/discussions)
+for Galaxy Brain, and show your project there for honest stars. House
+rules and good first PRs: [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 
 MIT
