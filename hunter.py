@@ -26,6 +26,14 @@ ACHIEVEMENTS = {
     "galaxy-brain": ("Galaxy Brain", [2, 8, 16, 32]),
     "starstruck": ("Starstruck", [16, 128, 512, 4096]),
     "public-sponsor": ("Public Sponsor", None),
+    "finishing-touch": ("Finishing Touch", [1, 4, 16, 32]),
+}
+# Badges nobody can earn anymore; shown only when a profile already has them.
+ARCHIVE = {
+    "heart-on-your-sleeve": "Heart On Your Sleeve (switched off)",
+    "open-sourcerer": "Open Sourcerer (switched off)",
+    "arctic-code-vault-contributor": "Arctic Code Vault Contributor (retired)",
+    "mars-2020-contributor": "Mars 2020 Contributor (retired)",
 }
 TIER_NAMES = ["default", "bronze", "silver", "gold"]
 
@@ -57,7 +65,7 @@ def parse_badges(html):
     badges = {}
     for m in re.finditer(r"achievement=([a-z0-9-]+)", html):
         slug = m.group(1)
-        if slug in badges or slug not in ACHIEVEMENTS:
+        if slug in badges or (slug not in ACHIEVEMENTS and slug not in ARCHIVE):
             continue
         window = html[m.end():m.end() + 1200]
         # Only trust a tier label that belongs to this badge: it must appear
@@ -126,6 +134,9 @@ def report(r):
         t, gap = next_gap(r["top_stars"], ACHIEVEMENTS["starstruck"][1])
         nxt = f", {gap} more stars to {t}" if t else ", maxed"
         lines.append(f"Starstruck progress: {r['top_repo']} at {r['top_stars']} stars{nxt}")
+    archive = [name for slug, name in ARCHIVE.items() if slug in r["badges"]]
+    if archive:
+        lines.append("Archive badges: " + ", ".join(archive))
     for w in r["warnings"]:
         lines.append(f"warning: {w}")
     return "\n".join(lines)
@@ -138,6 +149,7 @@ PLAN = {
     "pair-extraordinaire": "Pair with a real collaborator who agrees to be credited: add a Co-authored-by trailer to a commit in a PR that merges.",
     "galaxy-brain": "Answer questions in repository Discussions (not GitHub Community) where you actually know the answer; accepted answers count.",
     "starstruck": "Ship something useful and promote it honestly. No star farming, no fake accounts, no star-for-star.",
+    "finishing-touch": "Practically staff-only: merged PRs GitHub classifies as improving its own UI. No honest external grind is known; do not plan around it.",
     "public-sponsor": "Sponsor an open-source maintainer publicly via GitHub Sponsors. This one costs real money; it is optional.",
 }
 

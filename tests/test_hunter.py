@@ -54,3 +54,16 @@ class Plan(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ArchiveBadgeTest(unittest.TestCase):
+    def test_archive_badge_parsed_and_reported(self):
+        html = '<a href="/?achievement=arctic-code-vault-contributor">x</a>'
+        badges = hunter.parse_badges(html)
+        self.assertIn("arctic-code-vault-contributor", badges)
+        r = {"username": "x", "badges": badges, "merged_prs": None,
+             "top_repo": None, "top_stars": None, "warnings": []}
+        self.assertIn("Archive badges:", hunter.report(r))
+
+    def test_finishing_touch_listed(self):
+        self.assertIn("finishing-touch", hunter.ACHIEVEMENTS)
