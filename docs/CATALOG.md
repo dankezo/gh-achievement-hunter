@@ -38,6 +38,16 @@ verified 2026-10-17). Highlights are documented in GitHub Docs.
 | Arctic Code Vault Contributor | Code in the 2020 GitHub Archive Program snapshot stored in Svalbard. Retired. |
 | Mars 2020 Contributor | Code NASA JPL used for the Ingenuity helicopter. Retired. |
 | Proxima Pioneer / Staffshipper / Staffuser | GitHub staff only, internal Proxima program. |
+| Discussion answered | Legacy profile highlight for accepted Discussion answers, replaced by Galaxy Brain in 2022. |
+
+Heart On Your Sleeve and Open Sourcerer were briefly re-enabled by a
+backend error in early 2026, then switched off again within days. Anyone
+who acted in that window holds a genuinely rare badge.
+
+Adjacent but not profile achievements: GitHub Certifications (Foundations,
+Actions, Copilot, Administration, Advanced Security) via
+https://learn.github.com/credentials - paid exams, with student vouchers
+for some tracks.
 
 ## Gotchas that waste people's time
 
