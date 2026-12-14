@@ -161,6 +161,7 @@ def main(argv=None):
         s.add_argument("username")
         s.add_argument("--json", action="store_true")
     args = p.parse_args(argv)
+    args.username = args.username.lstrip("@")
     if not re.fullmatch(r"[A-Za-z0-9-]{1,39}", args.username):
         print(f"error: invalid GitHub username: {args.username!r}", file=sys.stderr)
         return 2
