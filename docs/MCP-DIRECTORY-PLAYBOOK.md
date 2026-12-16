@@ -35,3 +35,24 @@ Re-check each listing live before claiming it: registry name, Glama page,
 awesome-list PR state (open/merged, checks, labels), and whether a
 directory shows a stale version (LobeHub showed 2.8.2 while npm was newer).
 Record the check date next to every claim.
+
+## Directory dead-ends verified 2026-12-17
+
+- wong2/awesome-mcp-servers: README says "We do not accept PRs";
+  submissions go through mcpservers.org, where anti-rea-mcp is already
+  listed. Do not PR there.
+- appcypher/awesome-mcp-servers: archived and read-only since 2026-08-01.
+  Do not PR there.
+- OpenAlternative (openalternative.co/submit): a free queue exists, paid
+  only skips the queue, no agent ban was seen, and the account is signed
+  in via Google dannyphan190@gmail.com. But the guidelines require 50+
+  GitHub stars (250+ if the repo is under 6 months old), a commit within
+  the last 3 months, and an own-domain website; they do not list CLIs,
+  libraries or SDKs, browser extensions or plugins, or standalone MCP
+  servers or agent skills. antiRea (6 stars, TypeScript library) and
+  Agent Inspecto (browser extension) are both ineligible as positioned.
+  Do not submit until eligibility genuinely changes.
+- Rechecked 2026-12-17: punkpeye PR #22347 is still open, clean, with
+  checks passed and no reviews; mcp.directory still has no public
+  listing; Galaxy Brain is still 1 of 2 accepted (Plasmo #1306), with
+  8 answers awaiting acceptance.
