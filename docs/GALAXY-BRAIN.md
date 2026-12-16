@@ -32,3 +32,16 @@ and self-asked / self-accepted answers do not count.
 - Copy-pasting generic AI answers into repos you do not use.
 - Posting the same answer across many discussions.
 - Asking the asker to mark your answer accepted.
+
+
+## Current progress (updated 2026-12-17)
+
+- Accepted answers: **1 of 2** needed for the first tier.
+  - [Plasmo #1306](https://github.com/PlasmoHQ/plasmo/discussions/1306) — accepted 2026-12-16.
+- Answers posted, awaiting acceptance:
+  - [Plasmo #1332](https://github.com/PlasmoHQ/plasmo/discussions/1332)
+  - [WXT #1927](https://github.com/wxt-dev/wxt/discussions/1927)
+  - [WXT #1936](https://github.com/wxt-dev/wxt/discussions/1936)
+  - [WXT #1851](https://github.com/wxt-dev/wxt/discussions/1851)
+  - [Plasmo #1290](https://github.com/PlasmoHQ/plasmo/discussions/1290#discussioncomment-20464784) — answered 2026-12-17 (no uninstall hook in MV3; `chrome.runtime.setUninstallURL` and what Chrome already cleans up).
+  - [WXT #1840](https://github.com/wxt-dev/wxt/discussions/1840#discussioncomment-20464793) — answered 2026-12-17 (content scripts cannot run in Chrome's built-in PDF viewer; PDF.js viewer page / side panel workarounds).
