@@ -80,6 +80,12 @@ questions in [Discussions](https://github.com/dankezo/gh-achievement-hunter/disc
 for Galaxy Brain, and show your project there for honest stars. House
 rules and good first PRs: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Support
+
+If this saved you time, a coffee keeps the hunt going:
+[ko-fi.com/dankezo](https://ko-fi.com/dankezo). In Vietnam, Techcombank
+9119110119 works too. Thank you.
+
 ## License
 
 MIT
