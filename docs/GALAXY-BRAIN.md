@@ -45,3 +45,40 @@ and self-asked / self-accepted answers do not count.
   - [WXT #1851](https://github.com/wxt-dev/wxt/discussions/1851)
   - [Plasmo #1290](https://github.com/PlasmoHQ/plasmo/discussions/1290#discussioncomment-20464784) — answered 2026-12-17 (no uninstall hook in MV3; `chrome.runtime.setUninstallURL` and what Chrome already cleans up).
   - [WXT #1840](https://github.com/wxt-dev/wxt/discussions/1840#discussioncomment-20464793) — answered 2026-12-17 (content scripts cannot run in Chrome's built-in PDF viewer; PDF.js viewer page / side panel workarounds).
+
+
+## Repo map (checked 2026-12-17)
+
+Repos already used for answers: PlasmoHQ/plasmo, wxt-dev/wxt,
+crxjs/chrome-extension-tools. Prefer fresh repos over adding more answers
+in these three.
+
+No Discussions tab (checked, `/discussions` returns 404) — do not retry:
+
+- samrum/vite-plugin-web-extension
+- Julien-R44/vite-plugin-monkey
+- modelcontextprotocol/typescript-sdk
+- microsoft/TypeScript
+- mozilla/web-ext
+- GoogleChrome/chrome-extensions-samples
+- microsoft/playwright-mcp
+- puppeteer/puppeteer
+- anthropics/claude-code
+
+Q&A Discussions enabled, worth scanning for 0-comment questions:
+
+- PrefectHQ/fastmcp — answered
+  [#2601](https://github.com/PrefectHQ/fastmcp/discussions/2601#discussioncomment-20472968)
+  (PyInstaller metadata) and
+  [#1493](https://github.com/PrefectHQ/fastmcp/discussions/1493#discussioncomment-20472984)
+  (session isolation vs. shared state) on 2026-12-17.
+- extension-js/extension.js (org-level discussions), vitejs/vite,
+  ChromeDevTools/chrome-devtools-mcp, github/github-mcp-server,
+  upstash/context7.
+
+Warning from the 2026-12-17 scan: many `is:unanswered` questions in
+vitejs/vite, extension-js and ChromeDevTools/chrome-devtools-mcp already
+have a thorough comment that just was never marked accepted. Read the
+existing comments first — posting a duplicate of a good answer helps
+nobody and looks like badge farming. Only answer 0-comment questions, or
+ones where the existing comments miss the actual root cause.
